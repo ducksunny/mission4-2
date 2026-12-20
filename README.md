@@ -48,6 +48,7 @@ https://second-poppyseed-673.notion.site/Ai-43aa02d1497e80f1a3b2c7e6f94264e7
 - `워크플로우구조.png`: Make 시나리오 전체 구조
 - `워크플로우설명.md`: 모듈별 설정 설명
 - `노션DB저장결과.png`: 노션 DB에 저장된 결과
+- `워크플로우내보내기.json`: Make 시나리오 내보내기 파일 (Import Blueprint로 불러올 수 있음)
 - `코랩세션리포트.md`: 팀 세미나 리포트
 
 ## 한계
